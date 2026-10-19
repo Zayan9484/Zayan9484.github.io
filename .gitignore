@@ -8,3 +8,6 @@ __pycache__/
 node_modules/
 .DS_Store
 validation-fixture.json
+
+# CVs are shared privately for individual applications.
+*.pdf

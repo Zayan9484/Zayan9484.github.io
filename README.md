@@ -4,7 +4,7 @@ Personal portfolio covering **Cloud Infrastructure, Cybersecurity, and GenAI Dev
 
 **Website:** [zayan9484.github.io](https://zayan9484.github.io/)
 
-The site presents my professional experience, technical skills, seven project case studies, and downloadable CV. It preserves the existing portfolio's content, layout, dark and light themes, and interactions.
+The site presents my professional experience, technical skills, seven project case studies, and technical background. It preserves the existing portfolio's content, layout, dark and light themes, and interactions.
 
 ## Featured work
 
@@ -24,7 +24,6 @@ The site presents my professional experience, technical skills, seven project ca
 - Persistent dark/light theme preference.
 - Project filtering by cloud, cybersecurity, application systems, and GenAI.
 - Individual case-study pages and supporting project images.
-- Original PDF CV download and printable profile summary.
 - Email, LinkedIn, and GitHub contact links.
 
 ## Technology
@@ -39,7 +38,7 @@ GitHub Pages serves the generated `docs/` directory over HTTPS.
 | --- | --- |
 | `build.py` | Generates pages, sitemap, robots file, and Pages output |
 | `content.py` | Project data and professional profile links |
-| `assets/` | Source CSS, JavaScript, favicon, project images, and approved CV |
+| `assets/` | Source CSS, JavaScript, favicon, project images |
 | `docs/` | Generated, deployable website including copied assets |
 | `validate.py` | HTML, local-link, asset, and project-filter fixture checks |
 | `validate-interactions.mjs` | Existing interaction regression checks using Node.js |
@@ -69,7 +68,7 @@ Then open `http://localhost:8000/`.
 
 The portfolio itself is fully static. Contact uses email links and a clipboard button; it does not store form submissions. The Django and Startup Radar projects are case studies, not applications hosted by this repository. Startup Radar remains a private prototype at its existing external URL. Some project notes use Google Drive and are subject to their existing access permissions.
 
-The repository includes only the approved public CV and website assets. Earlier CV variants, withdrawn notes, internal deployment configuration, and credentials are excluded. Never commit secrets or private client material.
+The current repository includes website assets only. CV files, withdrawn notes, internal deployment configuration, and credentials are excluded. Application-specific CVs are supplied separately. Never commit secrets or private client material.
 
 ## Contact
 

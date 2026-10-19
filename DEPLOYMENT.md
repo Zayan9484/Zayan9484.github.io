@@ -19,14 +19,14 @@ python3 validate.py
 node validate-interactions.mjs
 ```
 
-The source checks cover 15 HTML pages, 222 internal references, seven project cards, filtering, theme persistence, mobile-menu logic, keyboard dismissal, email copying, and printing. These checks do not replace visual browser review at mobile and desktop widths.
+The source checks cover the generated HTML pages and internal references, seven project cards, filtering, theme persistence, mobile-menu logic, keyboard dismissal, email copying, and printing. These checks do not replace visual browser review at mobile and desktop widths.
 
-The current CV is copied byte-for-byte from `assets/Muhammad_Zayan_CV.pdf`; the generator does not rewrite the PDF.
+No CV PDFs are published. The generator excludes PDFs from the deployed assets.
 
 ## External links
 
 External Drive notes keep their current permissions. The Startup Radar link is explicitly labeled as a private prototype. Publishing this portfolio does not publish that application's data or backend. The portfolio has no backend feature that needs an alternative host.
 
-## Updating the CV
+## CV policy
 
-Replace `assets/Muhammad_Zayan_CV.pdf` with the intended public CV, rebuild, check, and commit the result. Review personal and client information before committing any new file.
+CVs are tailored and supplied separately for each application. There is no CV download or resume page on the public site. Earlier Git commits may retain previously published files; removing the current files does not rewrite repository history.
