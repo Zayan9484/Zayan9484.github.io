@@ -1,2 +1,78 @@
-# Zayan9484.github.io
-Personal portfolio — Cloud Infrastructure, Cybersecurity &amp; GenAI Development. Project case studies, professional experience, and CV.
+# Muhammad Zayan — Portfolio
+
+Personal portfolio covering **Cloud Infrastructure, Cybersecurity, and GenAI Development**.
+
+**Website:** [zayan9484.github.io](https://zayan9484.github.io/)
+
+The site presents my professional experience, technical skills, seven project case studies, and downloadable CV. It preserves the existing portfolio's content, layout, dark and light themes, and interactions.
+
+## Featured work
+
+| Project | Focus |
+| --- | --- |
+| SOC Detection Engineering | Wazuh, Suricata, Sysmon, endpoint and network telemetry |
+| Startup Radar | AI-assisted development of a startup and company discovery prototype |
+| AWS Cloud & Access Control | EC2, IAM, access boundaries, and infrastructure exercises |
+| AWS Production DevOps Platform | Ongoing cloud and delivery platform project |
+| Google Cloud Networking | Private VM access, VPC, IAP, and Cloud NAT |
+| Enterprise Network Segmentation | VLANs, switching, routing, and access controls |
+| Complaint Resolution Hub | Django complaint submission, tracking, and administration |
+
+## Features
+
+- Responsive pages with mobile navigation and a keyboard-accessible menu.
+- Persistent dark/light theme preference.
+- Project filtering by cloud, cybersecurity, application systems, and GenAI.
+- Individual case-study pages and supporting project images.
+- Original PDF CV download and printable profile summary.
+- Email, LinkedIn, and GitHub contact links.
+
+## Technology
+
+HTML, CSS, and vanilla JavaScript provide the browser experience. A small Python generator creates the pages. There are no runtime dependencies, API keys, database, server-side endpoints, or paid hosting services required by the portfolio.
+
+GitHub Pages serves the generated `docs/` directory over HTTPS.
+
+## Repository structure
+
+| Path | Purpose |
+| --- | --- |
+| `build.py` | Generates pages, sitemap, robots file, and Pages output |
+| `content.py` | Project data and professional profile links |
+| `assets/` | Source CSS, JavaScript, favicon, project images, and approved CV |
+| `docs/` | Generated, deployable website including copied assets |
+| `validate.py` | HTML, local-link, asset, and project-filter fixture checks |
+| `validate-interactions.mjs` | Existing interaction regression checks using Node.js |
+| `DEPLOYMENT.md` | Publishing configuration and verification notes |
+
+## Build and check
+
+Requires Python 3 and Node.js 22 or later. No package installation is needed.
+
+```sh
+python3 build.py
+python3 validate.py
+node validate-interactions.mjs
+```
+
+Edit `build.py` or `content.py` for content, and `assets/style.css` or `assets/app.js` for presentation and behavior. Run the commands above and commit both source changes and regenerated `docs/` files. GitHub Pages republishes changes pushed to `main`.
+
+To preview on your own computer:
+
+```sh
+python3 -m http.server 8000 --directory docs
+```
+
+Then open `http://localhost:8000/`.
+
+## Hosting scope and external resources
+
+The portfolio itself is fully static. Contact uses email links and a clipboard button; it does not store form submissions. The Django and Startup Radar projects are case studies, not applications hosted by this repository. Startup Radar remains a private prototype at its existing external URL. Some project notes use Google Drive and are subject to their existing access permissions.
+
+The repository includes only the approved public CV and website assets. Earlier CV variants, withdrawn notes, internal deployment configuration, and credentials are excluded. Never commit secrets or private client material.
+
+## Contact
+
+[GitHub](https://github.com/Zayan9484) · [LinkedIn](https://www.linkedin.com/in/muhammadzayan/) · [Email](mailto:zayanaamir9484@gmail.com)
+
+Copyright © 2026 Muhammad Zayan. No additional reuse license is granted by this repository.

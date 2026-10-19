@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zayan9484.github.io/sitemap.xml
