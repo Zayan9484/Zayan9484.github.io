@@ -16,8 +16,8 @@ const docRoot=new Element({theme:'dark'});
 const document={documentElement:docRoot,querySelector:s=>({'.theme-toggle':theme,'.menu-toggle':menu,'#main-nav':nav,'[data-copy-email]':copy,'[data-print]':print,'#toast':toast,'meta[name="color-scheme"]':scheme,'meta[name="theme-color"]':chrome}[s]??null),querySelectorAll:()=>[root],addEventListener:(name,fn)=>keys[name]=fn};
 const context={document,localStorage:{getItem:k=>stored[k]??null,setItem:(k,v)=>stored[k]=v},navigator:{clipboard:{writeText:async v=>clipboard=v}},window:{print:()=>printed++,addEventListener:(name,fn)=>windows[name]=fn},setTimeout:()=>1,clearTimeout:()=>{}};
 vm.runInNewContext(fs.readFileSync(new URL('./docs/assets/app.js',import.meta.url),'utf8'),context);
-assert.equal(count.textContent,'7 projects');
-for(const [category,expected] of [['cloud',3],['security',2],['systems',1],['ai',1],['all',7]]){await buttons.find(b=>b.dataset.filter===category).trigger('click');assert.equal(items.filter(i=>!i.hidden).length,expected);assert.equal(buttons.find(b=>b.dataset.filter===category).attrs['aria-pressed'],'true');}
+assert.equal(count.textContent,'8 projects');
+for(const [category,expected] of [['cloud',3],['security',2],['systems',1],['ai',2],['all',8]]){await buttons.find(b=>b.dataset.filter===category).trigger('click');assert.equal(items.filter(i=>!i.hidden).length,expected);assert.equal(buttons.find(b=>b.dataset.filter===category).attrs['aria-pressed'],'true');}
 assert.equal(docRoot.dataset.theme,'dark');assert.equal(scheme.content,'dark');assert.equal(theme.attrs['aria-label'],'Switch to light mode');
 await theme.trigger('click');assert.equal(docRoot.dataset.theme,'light');assert.equal(stored['zayan-theme'],'light');assert.equal(scheme.content,'light');assert.equal(chrome.content,'#f5f7fb');assert.equal(theme.attrs['aria-label'],'Switch to dark mode');
 await theme.trigger('click');assert.equal(docRoot.dataset.theme,'dark');assert.equal(stored['zayan-theme'],'dark');

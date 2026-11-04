@@ -4,13 +4,14 @@ Personal portfolio covering **Cloud Infrastructure, Cybersecurity, and GenAI Dev
 
 **Website:** [zayan9484.github.io](https://zayan9484.github.io/)
 
-The site presents my professional experience, technical skills, seven project case studies, and technical background. It preserves the existing portfolio's content, layout, dark and light themes, and interactions.
+The site presents my professional experience, technical skills, eight project case studies, and technical background. It preserves the existing portfolio's content, layout, dark and light themes, and interactions.
 
 ## Featured work
 
 | Project | Focus |
 | --- | --- |
 | SOC Detection Engineering | Wazuh, Suricata, Sysmon, endpoint and network telemetry |
+| CueNote | Timestamped training notes from narration and video frames |
 | Startup Radar | AI-assisted development of a startup and company discovery prototype |
 | AWS Cloud & Access Control | EC2, IAM, access boundaries, and infrastructure exercises |
 | AWS Production DevOps Platform | Ongoing cloud and delivery platform project |
