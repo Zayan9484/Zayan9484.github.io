@@ -25,7 +25,7 @@ No CV PDFs are published. The generator excludes PDFs from the deployed assets.
 
 ## External links
 
-External Drive notes keep their current permissions. The Startup Radar link is explicitly labeled as a private prototype. Publishing this portfolio does not publish that application's data or backend. The portfolio has no backend feature that needs an alternative host.
+External Drive notes keep their current permissions. The Startup Radar links point to its own public Vercel deployment and GitHub repository. That app is deployed separately; this portfolio does not host its code or backend. The portfolio has no backend feature that needs an alternative host.
 
 ## CV policy
 

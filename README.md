@@ -12,7 +12,7 @@ The site presents my professional experience, technical skills, eight project ca
 | --- | --- |
 | SOC Detection Engineering | Wazuh, Suricata, Sysmon, endpoint and network telemetry |
 | CueNote | Timestamped training notes from narration and video frames |
-| Startup Radar | AI-assisted development of a startup and company discovery prototype |
+| Startup Radar | AI-assisted development of a startup and company discovery app, live on Vercel |
 | AWS Cloud & Access Control | EC2, IAM, access boundaries, and infrastructure exercises |
 | AWS Production DevOps Platform | Ongoing cloud and delivery platform project |
 | Google Cloud Networking | Private VM access, VPC, IAP, and Cloud NAT |
@@ -67,7 +67,7 @@ Then open `http://localhost:8000/`.
 
 ## Hosting scope and external resources
 
-The portfolio itself is fully static. Contact uses email links and a clipboard button; it does not store form submissions. The Django and Startup Radar projects are case studies, not applications hosted by this repository. Startup Radar remains a private prototype at its existing external URL. Some project notes use Google Drive and are subject to their existing access permissions.
+The portfolio itself is fully static. Contact uses email links and a clipboard button; it does not store form submissions. The Django and Startup Radar projects are case studies, not applications hosted by this repository. Startup Radar is a separate open-source app (https://github.com/Zayan9484/startup-radar) deployed on Vercel at https://startup-radar-alpha.vercel.app. Some project notes use Google Drive and are subject to their existing access permissions.
 
 The current repository includes website assets only. CV files, withdrawn notes, internal deployment configuration, and credentials are excluded. Application-specific CVs are supplied separately. Never commit secrets or private client material.
 
