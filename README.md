@@ -11,7 +11,7 @@ The site presents my professional experience, technical skills, eight project ca
 | Project | Focus |
 | --- | --- |
 | SOC Detection Engineering | Wazuh, Suricata, Sysmon, endpoint and network telemetry |
-| CueNote | Timestamped training notes from narration and video frames |
+| NOTIQ | Windows app for AI meeting and video notes and activity insights; grew out of the CueNote extension |
 | Startup Radar | AI-assisted development of a startup and company discovery app, live on Vercel |
 | AWS Cloud & Access Control | EC2, IAM, access boundaries, and infrastructure exercises |
 | AWS Production DevOps Platform | Ongoing cloud and delivery platform project |
