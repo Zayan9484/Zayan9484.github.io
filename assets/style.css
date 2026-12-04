@@ -118,3 +118,4 @@
 .skills-grid p{margin:0;color:var(--muted);font-size:14px;line-height:1.9;overflow-wrap:anywhere}
 @media(max-width:620px){.skills-grid{grid-template-columns:1fr;gap:14px}.skills-grid article{padding:21px}.skills-grid h3{font-size:16px}.skills-grid p{font-size:13px}}
 @media print{.skills-grid{gap:12px}.skills-grid article{padding:12px;background:white;border-color:#ccc;break-inside:avoid}.skills-grid p{font-size:10pt}.skills-grid h3{font-size:11pt}}
+.project-card{display:flex;flex-direction:column}.project-card-link{flex:1;height:auto}.card-links{display:flex;flex-wrap:wrap;gap:8px 22px;padding:14px 27px 18px;border-top:1px solid #2b3c53}.card-links .text-link{font-size:13px;color:var(--project-accent)}.card-links .text-link:hover{color:var(--text)}[data-theme=light] .card-links{border-color:var(--line)}
