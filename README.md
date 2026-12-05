@@ -73,6 +73,6 @@ The current repository includes website assets only. CV files, withdrawn notes, 
 
 ## Contact
 
-[GitHub](https://github.com/Zayan9484) · [LinkedIn](https://www.linkedin.com/in/muhammadzayan/) · [Email](mailto:zayanaamir9484@gmail.com)
+[GitHub](https://github.com/Zayan9484) · [LinkedIn](https://www.linkedin.com/in/muhammadzayan/) · [Email](mailto:muhammad.zayan9484@gmail.com)
 
 Copyright © 2026 Muhammad Zayan. No additional reuse license is granted by this repository.

@@ -9,7 +9,7 @@ class Element{
 const root=new Element(),items=fixture.projects.items.map(d=>new Element(d)),buttons=fixture.projects.filters.map(f=>new Element({filter:f})),count=new Element(),empty=new Element();
 root.querySelectorAll=sel=>sel==='[data-category]'?items:buttons;
 root.querySelector=sel=>({'.results-count':count,'.empty-message':empty}[sel]??null);
-const theme=new Element(),menu=new Element(),nav=new Element(),navlink=new Element(),copy=new Element({copyEmail:'zayanaamir9484@gmail.com'}),print=new Element(),toast=new Element(),scheme={},chrome={};
+const theme=new Element(),menu=new Element(),nav=new Element(),navlink=new Element(),copy=new Element({copyEmail:'muhammad.zayan9484@gmail.com'}),print=new Element(),toast=new Element(),scheme={},chrome={};
 nav.querySelectorAll=()=>[navlink];
 const keys={},windows={};let stored={},clipboard='',printed=0;
 const docRoot=new Element({theme:'dark'});
@@ -28,5 +28,5 @@ const boot=fs.readFileSync(new URL('./docs/index.html',import.meta.url),'utf8').
 for(const saved of ['light','dark','invalid',null]){stored['zayan-theme']=saved;docRoot.dataset.theme='dark';vm.runInNewContext(boot,context);assert.equal(docRoot.dataset.theme,saved==='light'?'light':'dark');}
 context.localStorage.getItem=()=>{throw Error('blocked')};docRoot.dataset.theme='dark';vm.runInNewContext(boot,context);assert.equal(docRoot.dataset.theme,'dark');
 await menu.trigger('click');assert.equal(menu.attrs['aria-expanded'],'true');assert(nav.classes.has('open'));keys.keydown({key:'Escape'});assert.equal(menu.attrs['aria-expanded'],'false');assert(menu.focused);await menu.trigger('click');await navlink.trigger('click');assert(!nav.classes.has('open'));
-await copy.trigger('click');assert.equal(clipboard,'zayanaamir9484@gmail.com');context.navigator.clipboard.writeText=async()=>{throw Error('denied')};await copy.trigger('click');assert(toast.textContent.includes('Copy unavailable'));await print.trigger('click');assert.equal(printed,1);
+await copy.trigger('click');assert.equal(clipboard,'muhammad.zayan9484@gmail.com');context.navigator.clipboard.writeText=async()=>{throw Error('denied')};await copy.trigger('click');assert(toast.textContent.includes('Copy unavailable'));await print.trigger('click');assert.equal(printed,1);
 console.log('Passed: project filters; dark default; light/dark toggle; persistence; cross-tab sync; blocked storage; menu/Escape; clipboard; print.');
